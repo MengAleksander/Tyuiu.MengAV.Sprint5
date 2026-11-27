@@ -12,4 +12,14 @@
     <Project Path="Tyuiu.MengAV.Sprint5.Task1.V22.Test/Tyuiu.MengAV.Sprint5.Task1.V22.Test.csproj" />
     <Project Path="Tyuiu.MengAV.Sprint5.Task1.V22/Tyuiu.MengAV.Sprint5.Task1.V22.csproj" />
   </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.MengAV.Sprint5.Task2.V15.Lib/Tyuiu.MengAV.Sprint5.Task2.V15.Lib.csproj" />
+    <Project Path="Tyuiu.MengAV.Sprint5.Task2.V15.Test/Tyuiu.MengAV.Sprint5.Task2.V15.Test.csproj" />
+    <Project Path="Tyuiu.MengAV.Sprint5.Task2.V15/Tyuiu.MengAV.Sprint5.Task2.V15.csproj" />
+  </Folder>
+  <Folder Name="/Task3/" />
+  <Folder Name="/Task4/" />
+  <Folder Name="/Task5/" />
+  <Folder Name="/Task6/" />
+  <Folder Name="/Task7/" />
 </Solution>
