@@ -17,7 +17,11 @@
     <Project Path="Tyuiu.MengAV.Sprint5.Task2.V15.Test/Tyuiu.MengAV.Sprint5.Task2.V15.Test.csproj" />
     <Project Path="Tyuiu.MengAV.Sprint5.Task2.V15/Tyuiu.MengAV.Sprint5.Task2.V15.csproj" />
   </Folder>
-  <Folder Name="/Task3/" />
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.MengAV.Sprint5.Task3.V6.Lib/Tyuiu.MengAV.Sprint5.Task3.V6.Lib.csproj" />
+    <Project Path="Tyuiu.MengAV.Sprint5.Task3.V6.Test/Tyuiu.MengAV.Sprint5.Task3.V6.Test.csproj" />
+    <Project Path="Tyuiu.MengAV.Sprint5.Task3.V6/Tyuiu.MengAV.Sprint5.Task3.V6.csproj" />
+  </Folder>
   <Folder Name="/Task4/" />
   <Folder Name="/Task5/" />
   <Folder Name="/Task6/" />
