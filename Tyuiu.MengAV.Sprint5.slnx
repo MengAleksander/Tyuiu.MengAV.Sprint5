@@ -2,4 +2,10 @@
   <Folder Name="/Content/">
     <File Path="Cap.txt" />
   </Folder>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.MengAV.Sprint5.Task0.V6.Lib/Tyuiu.MengAV.Sprint5.Task0.V6.Lib.csproj" />
+    <Project Path="Tyuiu.MengAV.Sprint5.Task0.V6.Test/Tyuiu.MengAV.Sprint5.Task0.V6.Test.csproj" />
+    <Project Path="Tyuiu.MengAV.Sprint5.Task0.V6/Tyuiu.MengAV.Sprint5.Task0.V6.csproj" />
+  </Folder>
+  <Folder Name="/Task1/" />
 </Solution>
