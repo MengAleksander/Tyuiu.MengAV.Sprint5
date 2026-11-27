@@ -25,7 +25,7 @@ namespace Tyuiu.MengAV.Sprint5.Task1.V22.Lib
                 }
                 else
                 {
-                    value = Math.Sin(x) + (Math.Cos(x) + 1) / x + 2 * x;
+                    value = Math.Sin(x) + (Math.Cos(x) + 1) / (2 - x) + 2 * x;
                 }
 
                 table.AppendLine($"| {x,5} | {value,7:F2} |");
