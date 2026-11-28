@@ -4,6 +4,7 @@
     <File Path="InPutDataFileTask4V11.txt" />
     <File Path="InPutDataFileTask5V30.txt" />
     <File Path="InPutDataFileTask6V23.txt" />
+    <File Path="InPutDataFileTask7V6.txt" />
   </Folder>
   <Folder Name="/Task0/">
     <Project Path="Tyuiu.MengAV.Sprint5.Task0.V6.Lib/Tyuiu.MengAV.Sprint5.Task0.V6.Lib.csproj" />
@@ -40,5 +41,9 @@
     <Project Path="Tyuiu.MengAV.Sprint5.Task6.V23.Test/Tyuiu.MengAV.Sprint5.Task6.V23.Test.csproj" />
     <Project Path="Tyuiu.MengAV.Sprint5.Task6.V23/Tyuiu.MengAV.Sprint5.Task6.V23.csproj" />
   </Folder>
-  <Folder Name="/Task7/" />
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.MengAV.Sprint5.Task7.V6.Lib/Tyuiu.MengAV.Sprint5.Task7.V6.Lib.csproj" />
+    <Project Path="Tyuiu.MengAV.Sprint5.Task7.V6.Test/Tyuiu.MengAV.Sprint5.Task7.V6.Test.csproj" />
+    <Project Path="Tyuiu.MengAV.Sprint5.Task7.V6/Tyuiu.MengAV.Sprint5.Task7.V6.csproj" />
+  </Folder>
 </Solution>
